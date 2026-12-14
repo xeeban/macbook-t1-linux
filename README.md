@@ -63,3 +63,7 @@ A nine-year-old laptop, written off as e-waste by its OS's end-of-life, is now a
 ---
 
 *By [Nori Nishigaya](https://github.com/xeeban) · Victoria, BC · [Emergent Insights](https://emergentinsights.substack.com/)*
+
+---
+
+Built by [Nori Nishigaya](https://www.emergentinsights.io/work-with-me), a fractional CTO and AI consultant in Victoria, BC. More about this project: [emergentinsights.io/projects/macbook-t1-linux](https://www.emergentinsights.io/projects/macbook-t1-linux). Other open-source work: [emergentinsights.io/projects](https://www.emergentinsights.io/projects#open-source).
